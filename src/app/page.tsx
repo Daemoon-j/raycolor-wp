@@ -89,7 +89,7 @@ export default function Home() {
       </section>
 
       <footer className="p-8 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Empresa. Todos los derechos reservados.
+        © 2026 Empresa. Todos los derechos reservados.
       </footer>
 
     </main>
