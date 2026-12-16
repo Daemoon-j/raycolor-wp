@@ -40,7 +40,7 @@ export default function Home() {
           {/* LOGO */}
           <Link href="/" aria-label="Ray Color - Inicio">
             <Image
-              src="/images/raycolor-principal-logo.png"
+              src="/images/raycolor-principal-logo.webp"
               alt="Ray Color"
               width={190}
               height={68}
@@ -164,7 +164,7 @@ export default function Home() {
   {/* Imagen de fondo de productos */}
   <div className="absolute inset-y-0 right-[-17%] bottom-[-20] -z-10 w-[100%] object-right-bottom">
     <Image
-      src="/images/hero-product.png"
+      src="/images/hero-product.webp"
       alt="Productos y tintas Ray Color"
       fill
       className="object-contain object-right scale-70"
@@ -248,7 +248,7 @@ export default function Home() {
         {/* Imagen */}
         <div className="absolute right-0 top-0 h-full w-[65%] z-0">
           <Image
-            src="/images/products-example-1.png"
+            src="/images/products-example.webp"
             alt="Productos y actividades de Ray Color"
             fill
             sizes="(max-width: 768px) 100vw, 65vw"
@@ -380,7 +380,7 @@ export default function Home() {
         {/* Imagen */}
         <div className="absolute left-0 top-0 h-full w-[75%] z-0">
           <Image
-            src="/images/rc-laboratory.jpeg"
+            src="/images/rc-laboratory.webp"
             alt="Control de calidad Ray Color"
             fill
             sizes="(max-width: 768px) 100vw, 75vw"
@@ -444,7 +444,7 @@ export default function Home() {
       {/* PIE DE PÁGINA */}
       <footer className="site-footer">
         <Image
-          src="/images/raycolor-principal-logo.png"
+          src="/images/raycolor-principal-logo.webp"
           alt="Ray Color"
           width={150}
           height={54}
