@@ -1,6 +1,5 @@
 import Image from "next/image";
-
-const whatsapp = "https://wa.me/525543703082";
+import { siteConfig } from "@/src/config/site";
 
 function AboutSection() {
   return (
@@ -69,7 +68,7 @@ function ProductsSection() {
         </p>
 
         <a
-          href={whatsapp}
+          href={siteConfig.contact.whatsapp.url}
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center gap-2 font-bold text-[#e5262b] underline underline-offset-4 decoration-2 hover:text-[#ff9f2a] transition-colors"
@@ -231,7 +230,7 @@ function CallToActionSection() {
       <p>Cuéntanos sobre tu proyecto. Estamos listos para ayudarte.</p>
 
       <a
-        href={whatsapp}
+        href={siteConfig.contact.whatsapp.url}
         target="_blank"
         rel="noreferrer"
         className="primary-button"
@@ -243,6 +242,8 @@ function CallToActionSection() {
 }
 
 function ContactSection() {
+  const { contact } = siteConfig;
+
   return (
     <section id="contacto" className="contact-section">
       <div>
@@ -251,15 +252,21 @@ function ContactSection() {
       </div>
 
       <div className="contact-details">
-        <a href="tel:5543703082">55 4370 3082</a>
-        <a href="tel:5557187077">55 5718 7077</a>
-        <a href="mailto:ventas@raycolor.com.mx">
-          ventas@raycolor.com.mx
+        {contact.phones.map(({ label, href }) => (
+          <a key={href} href={href}>
+            {label}
+          </a>
+        ))}
+
+        <a href={`mailto:${contact.email}`}>
+          {contact.email}
         </a>
 
         <p>
-          Av. Vía Gustavo Baz 347-A, Ex Hacienda del Cristo,
-          Naucalpan de Juárez, Estado de México.
+          {contact.address.street},{" "}
+          {contact.address.neighborhood},{" "}
+          {contact.address.city},{" "}
+          {contact.address.state}.
         </p>
       </div>
     </section>

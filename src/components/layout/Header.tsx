@@ -1,15 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import MobileMenu from "./MobileMenu";
-
-const whatsapp = "https://wa.me/525543703082";
-
-const navigationLinks = [
-  { label: "Nosotros", href: "/#nosotros" },
-  { label: "Productos", href: "/#productos" },
-  { label: "Infraestructura", href: "/#infraestructura" },
-  { label: "Contacto", href: "/#contacto" },
-];
+import { siteConfig } from "@/src/config/site";
 
 export default function Header() {
   return (
@@ -19,8 +11,8 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" aria-label="Ray Color - Inicio">
           <Image
-            src="/images/raycolor-principal-logo.webp"
-            alt="Ray Color"
+            src={siteConfig.logo.src}
+            alt={siteConfig.logo.alt}
             width={190}
             height={68}
             priority
@@ -30,7 +22,7 @@ export default function Header() {
 
         {/* Desktop navigation */}
         <nav className="hidden items-center gap-9 md:flex">
-          {navigationLinks.map(({ label, href }) => (
+          {siteConfig.navigation.map(({ label, href }) => (
             <Link
               key={href}
               href={href}
@@ -47,7 +39,7 @@ export default function Header() {
 
         {/* Desktop quote button */}
         <a
-          href={whatsapp}
+          href={siteConfig.contact.whatsapp.url}
           target="_blank"
           rel="noreferrer"
           className="hidden rounded-full bg-[#e5262b] px-6 py-3 text-sm font-bold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-[#c91e24] md:inline-flex"

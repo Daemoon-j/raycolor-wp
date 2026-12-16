@@ -1,6 +1,5 @@
 import Image from "next/image";
-
-const whatsapp = "https://wa.me/525543703082";
+import { siteConfig } from "@/src/config/site";
 
 export default function HeroSection() {
   return (
@@ -47,7 +46,7 @@ export default function HeroSection() {
           </a>
 
           <a
-            href={whatsapp}
+            href={siteConfig.contact.whatsapp.url}
             target="_blank"
             rel="noreferrer"
             className="rounded-md border-2 border-yellow-300 px-6 py-3 text-xs font-extrabold text-white transition-all duration-300 hover:bg-yellow-300 hover:text-gray-900"

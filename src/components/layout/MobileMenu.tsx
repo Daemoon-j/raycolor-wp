@@ -2,15 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-
-const whatsapp = "https://wa.me/525543703082";
-
-const navigationLinks = [
-  { label: "Nosotros", href: "/#nosotros" },
-  { label: "Productos", href: "/#productos" },
-  { label: "Infraestructura", href: "/#infraestructura" },
-  { label: "Contacto", href: "/#contacto" },
-];
+import { siteConfig } from "@/src/config/site";
 
 export default function MobileMenu() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -20,7 +12,7 @@ export default function MobileMenu() {
       {/* Mobile controls */}
       <div className="flex items-center gap-3 md:hidden">
         <a
-          href={whatsapp}
+          href={siteConfig.contact.whatsapp.url}
           target="_blank"
           rel="noreferrer"
           className="rounded-full bg-[#e5262b] px-4 py-2 text-xs font-bold text-white"
@@ -42,7 +34,7 @@ export default function MobileMenu() {
       {/* Mobile navigation */}
       {menuOpen && (
         <nav className="absolute left-0 top-full flex w-full flex-col gap-5 border-t border-[#704010]/10 bg-[#fff4df] px-6 py-6 md:hidden">
-          {navigationLinks.map(({ label, href }) => (
+          {siteConfig.navigation.map(({ label, href }) => (
             <Link
               key={href}
               href={href}
