@@ -1,11 +1,12 @@
-
 import type { Metadata } from "next";
+import Header from "@/src/components/layout/Header";
+import Footer from "@/src/components/layout/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Nombre de la empresa",
-    template: "%s | Nombre de la empresa",
+    default: "Ray Color",
+    template: "%s | Ray Color",
   },
   description:
     "Descripción corporativa de la empresa y sus servicios.",
@@ -22,8 +23,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }
-
