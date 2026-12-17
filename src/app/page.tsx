@@ -3,7 +3,7 @@ import HomeSections from "@/src/components/home/HomeSections";
 
 export default function Home() {
   return (
-    <main className="pt-[90px]">
+    <main>
       <HeroSection />
       <HomeSections />
     </main>

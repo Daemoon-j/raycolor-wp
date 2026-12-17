@@ -1,220 +1,67 @@
 import Image from "next/image";
 import { siteConfig } from "@/src/config/site";
-
-function AboutSection() {
-  return (
-    <section
-      id="nosotros"
-      className="relative w-full bg-[#ffb84d] px-6 py-20 md:px-12 lg:px-[10%] z-[-5]"
-    >
-      <div className="max-w-5xl">
-        <div className="flex items-center gap-3 mb-6">
-          <span className="w-10 h-[3px] bg-[#e5262b] rounded-full" />
-          <p className="text-xs font-bold uppercase tracking-[3px] text-[#e5262b]">
-            Conoce Ray Color
-          </p>
-        </div>
-
-        <h2 className="mb-6 text-3xl md:text-xl lg:text-4xl font-black leading-tight text-[#704010]">
-          La tinta que da vida
-          <br className="hidden md:block" /> a tus ideas.
-        </h2>
-
-        <p className="max-w-2xl text-lg md:text-xl leading-relaxed text-[#4d4d4d]">
-          Somos especialistas en el desarrollo y producción de tintas.
-          Trabajamos para ofrecer soluciones de calidad que respondan a las
-          necesidades de nuestros clientes y sus proyectos.
-        </p>
-      </div>
-    </section>
-  );
-}
+import CapabilitiesCarousel from "@/src/components/home/CapabilitiesCarousel";
 
 function ProductsSection() {
   return (
     <section
       id="productos"
-      className="relative w-full min-h-[580px] flex items-center px-6 py-16 md:px-12 lg:px-[10%] overflow-hidden bg-[#fff4df]"
+      className="relative isolate scroll-mt-header overflow-hidden bg-brand-cream"
     >
-      {/* Product image */}
-      <div className="absolute right-0 top-0 h-full w-[65%] z-0">
+      {/* Product background image */}
+      <div className="pointer-events-none absolute inset-y-0 right-0 -z-10 w-full lg:w-1/2">
         <Image
           src="/images/products-example.webp"
-          alt="Productos y actividades de Ray Color"
+          alt=""
           fill
-          sizes="(max-width: 768px) 100vw, 65vw"
+          sizes="(min-width: 1024px) 50vw, 100vw"
           className="object-contain object-right"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#fff4df] via-[#fff4df]/30 to-transparent" />
+        {/* Mobile gradient overlay */}
+        <div className="absolute inset-0 bg-linear-to-r from-brand-cream via-brand-cream/90 to-brand-cream/40 lg:hidden" />
       </div>
 
       {/* Section content */}
-      <div className="relative z-10 w-full md:w-[55%] lg:w-[48%]">
-        <div className="flex items-center gap-3 mb-6">
-          <span className="w-10 h-[3px] bg-[#e5262b] rounded-full" />
-          <p className="text-xs font-bold uppercase tracking-[3px] text-[#e5262b]">
-            Nuestro catálogo
-          </p>
-        </div>
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center px-6 py-16 sm:px-10 lg:min-h-145 lg:grid-cols-2 lg:px-12 lg:py-24">
 
-        <h2 className="mb-6 text-4xl md:text-5xl font-black leading-tight text-[#704010]">
-          Productos <br /> Ray Color
-        </h2>
+        <div className="min-w-0">
 
-        <p className="mb-8 text-lg md:text-xl text-[#555] leading-relaxed">
-          Contamos con diferentes líneas de productos para responder
-          a las necesidades de la industria y la impresión.
-        </p>
+          {/* Section label */}
+          <div className="mb-6 flex items-center gap-3">
+            <span
+              aria-hidden="true"
+              className="h-0.75 w-10 shrink-0 rounded-full bg-brand-red"
+            />
 
-        <a
-          href={siteConfig.contact.whatsapp.url}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-2 font-bold text-[#e5262b] underline underline-offset-4 decoration-2 hover:text-[#ff9f2a] transition-colors"
-        >
-          Pregunta por nuestro catálogo
-          <span>→</span>
-        </a>
-      </div>
-    </section>
-  );
-}
+            <p className="text-xs font-bold uppercase tracking-widest text-brand-red">
+              Nuestro catálogo
+            </p>
+          </div>
 
-function HumanFactorSection() {
-  return (
-    <section
-      id="infraestructura"
-      className="relative w-full min-h-[580px] flex items-center px-6 py-16 md:px-12 lg:px-[10%] overflow-hidden bg-[#ffb84d]"
-    >
-      {/* Team image */}
-      <div className="absolute left-0 top-0 h-full w-[75%] z-0">
-        <Image
-          src="/images/human-factor/hf-principal.webp"
-          alt="Equipo de trabajo Ray Color"
-          fill
-          sizes="(max-width: 768px) 100vw, 75vw"
-          className="object-cover object-left"
-        />
-
-        <div className="absolute inset-0 bg-gradient-to-l from-[#ffb84d] via-[#ffb84d]/30 to-transparent" />
-      </div>
-
-      {/* Section content */}
-      <div className="relative z-10 ml-auto w-full md:w-[55%] lg:w-[48%] bg-[#fff4df] py-12 px-8 md:px-12 lg:px-14 rounded-2xl shadow-xl">
-        <div className="flex items-center gap-3 mb-6">
-          <span className="w-10 h-[3px] bg-[#e5262b] rounded-full" />
-          <p className="text-xs font-bold uppercase tracking-[3px] text-[#e5262b]">
-            Capacidad de producción
-          </p>
-        </div>
-
-        <h2 className="mb-6 text-3xl md:text-4xl font-black leading-tight text-[#704010]">
-          Infraestructura y factor humano.
-        </h2>
-
-        <p className="text-lg md:text-xl text-[#555] leading-relaxed">
-          Contamos con espacios, maquinaria y tecnología para garantizar
-          la producción de nuestros productos, así como personal calificado
-          y comprometido.
-        </p>
-
-        <div className="mt-8 w-16 h-1 bg-[#ff9f2a] rounded-full" />
-      </div>
-    </section>
-  );
-}
-
-function RawMaterialsSection() {
-  return (
-    <section
-      id="materia-prima"
-      className="relative w-full min-h-[580px] overflow-hidden
-      bg-[#fff4df] px-6 py-16 md:px-12 lg:px-[10%]"
-    >
-      {/* Raw materials image */}
-      <div className="absolute right-0 top-0 h-full w-full md:w-[75%]">
-        <Image
-          src="/images/material.webp"
-          alt="Materias primas Ray Color"
-          fill
-          sizes="(max-width: 768px) 100vw, 75vw"
-          className="object-cover object-right"
-        />
-
-        {/* Gradient overlay */}
-        <div
-          className="absolute inset-0 bg-gradient-to-r
-          from-[#fff4df] via-[#fff4df]/10 to-transparent"
-        />
-      </div>
-
-      {/* Section content */}
-      <div className="relative z-10 flex min-h-[450px] items-center">
-        <div
-          className="w-full rounded-2xl bg-[#ffad33] p-8 shadow-xl
-          md:w-[55%] lg:w-[48%] md:p-12"
-        >
-          <p
-            className="mb-4 text-xs font-bold uppercase tracking-[3px]
-            text-[#e5262b]"
-          >
-            Nuestra base
-          </p>
-
-          <h2
-            className="mb-6 text-4xl font-extrabold leading-tight
-            text-[#704010] md:text-5xl"
-          >
-            Materias primas de calidad
+          {/* Section heading */}
+          <h2 className="mb-6 text-3xl leading-tight font-black text-brand-brown sm:text-4xl lg:text-5xl">
+            Productos Ray Color
           </h2>
 
-          <p className="text-base leading-8 text-[#4d4d4d]">
-            Seleccionamos cuidadosamente nuestras materias primas para
-            garantizar productos confiables, resistentes y con excelentes
-            resultados.
+          {/* Section description */}
+          <p className="mb-8 max-w-xl text-base leading-relaxed text-secondary-text sm:text-lg lg:text-xl">
+            Contamos con diferentes líneas de productos para responder
+            a las necesidades de la industria y la impresión.
           </p>
+
+          {/* Catalog link */}
+          <a
+            href={siteConfig.contact.whatsapp.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-sm font-bold text-brand-red underline decoration-2 underline-offset-4 transition-colors duration-200 hover:text-brand-red-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-red"
+          >
+            Pregunta por nuestro catálogo
+            <span aria-hidden="true">→</span>
+          </a>
+
         </div>
-      </div>
-    </section>
-  );
-}
-
-function QualitySection() {
-  return (
-    <section className="relative w-full min-h-[580px] flex items-center py-16 px-6 md:px-12 lg:px-[10%] overflow-hidden bg-[#ffb84d]">
-      {/* Laboratory image */}
-      <div className="absolute left-0 top-0 h-full w-[75%] z-0">
-        <Image
-          src="/images/rc-laboratory.webp"
-          alt="Control de calidad Ray Color"
-          fill
-          sizes="(max-width: 768px) 100vw, 75vw"
-          className="object-cover object-left"
-        />
-
-        <div className="absolute inset-0 bg-gradient-to-l from-[#ffb84d] via-[#ffb84d]/30 to-transparent" />
-      </div>
-
-      {/* Section content */}
-      <div className="relative z-10 ml-auto w-full md:w-[55%] lg:w-[48%] bg-[#fff4df] py-12 px-8 md:px-12 lg:px-14 rounded-2xl shadow-xl">
-        <div className="flex items-center gap-3 mb-6">
-          <span className="w-10 h-[3px] bg-[#e5262b] rounded-full" />
-          <p className="text-xs font-bold uppercase tracking-[3px] text-[#e5262b]">
-            Excelencia en cada proceso
-          </p>
-        </div>
-
-        <h2 className="mb-6 text-3xl md:text-4xl font-black leading-tight text-[#704010]">
-          Calidad que se comprueba.
-        </h2>
-
-        <p className="text-lg md:text-xl text-[#555] leading-relaxed">
-          Nuestro laboratorio supervisa constantemente los procesos
-          y productos para mantener nuestros estándares de calidad.
-        </p>
-
-        <div className="mt-8 w-16 h-1 bg-[#ff9f2a] rounded-full" />
       </div>
     </section>
   );
@@ -222,21 +69,35 @@ function QualitySection() {
 
 function CallToActionSection() {
   return (
-    <section className="closing-section">
-      <p className="eyebrow">Ray Color</p>
+    <section className="bg-brand-dark px-6 py-16 text-center text-white md:px-10 md:py-24">
+      <div className="mx-auto max-w-4xl">
 
-      <h2>Nosotros ponemos la tinta, tú las ideas.</h2>
+        {/* Section label */}
+        <p className="mb-4 text-xs font-extrabold uppercase tracking-widest text-brand-red">
+          {siteConfig.name}
+        </p>
 
-      <p>Cuéntanos sobre tu proyecto. Estamos listos para ayudarte.</p>
+        {/* Section heading */}
+        <h2 className="mb-5 text-[clamp(2rem,4vw,3rem)] leading-tight font-extrabold">
+          Nosotros ponemos la tinta, tú las ideas.
+        </h2>
 
-      <a
-        href={siteConfig.contact.whatsapp.url}
-        target="_blank"
-        rel="noreferrer"
-        className="primary-button"
-      >
-        Cotiza por WhatsApp
-      </a>
+        {/* Section description */}
+        <p className="mx-auto mb-8 max-w-xl text-base leading-relaxed text-gray-300 md:text-lg">
+          Cuéntanos sobre tu proyecto. Estamos listos para ayudarte.
+        </p>
+
+        {/* Quote button */}
+        <a
+          href={siteConfig.contact.whatsapp.url}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center justify-center rounded-lg bg-brand-red px-6 py-4 font-bold text-white transition duration-200 hover:bg-brand-red-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-safe:hover:-translate-y-1 motion-safe:active:scale-95 motion-reduce:transition-none"
+        >
+          Cotiza por WhatsApp
+        </a>
+
+      </div>
     </section>
   );
 }
@@ -245,29 +106,52 @@ function ContactSection() {
   const { contact } = siteConfig;
 
   return (
-    <section id="contacto" className="contact-section">
-      <div>
-        <p className="eyebrow">Estamos para ayudarte</p>
-        <h2>Hablemos de tu próximo proyecto.</h2>
-      </div>
+    <section
+      id="contacto"
+      className="scroll-mt-header bg-background px-6 py-16 md:px-10 md:py-24 lg:px-12"
+    >
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 md:grid-cols-2 md:items-center lg:gap-16">
 
-      <div className="contact-details">
-        {contact.phones.map(({ label, href }) => (
-          <a key={href} href={href}>
-            {label}
+        {/* Section heading */}
+        <div>
+          <p className="mb-4 text-xs font-extrabold uppercase tracking-widest text-brand-red">
+            Estamos para ayudarte
+          </p>
+
+          <h2 className="max-w-xl text-[clamp(2rem,4vw,3rem)] leading-tight font-extrabold text-brand-brown">
+            Hablemos de tu próximo proyecto.
+          </h2>
+        </div>
+
+        {/* Contact information */}
+        <address className="flex flex-col items-start gap-4 leading-relaxed not-italic">
+
+          {contact.phones.map(({ label, href }) => (
+            <a
+              key={href}
+              href={href}
+              className="font-bold text-foreground transition-colors duration-200 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-red"
+            >
+              {label}
+            </a>
+          ))}
+
+          <a
+            href={`mailto:${contact.email}`}
+            className="max-w-full wrap-break-word font-bold text-foreground transition-colors duration-200 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-red"
+          >
+            {contact.email}
           </a>
-        ))}
 
-        <a href={`mailto:${contact.email}`}>
-          {contact.email}
-        </a>
+          <p className="max-w-md text-muted">
+            {contact.address.street},{" "}
+            {contact.address.neighborhood},{" "}
+            {contact.address.city},{" "}
+            {contact.address.state},{" "}
+            {contact.address.country}.
+          </p>
 
-        <p>
-          {contact.address.street},{" "}
-          {contact.address.neighborhood},{" "}
-          {contact.address.city},{" "}
-          {contact.address.state}.
-        </p>
+        </address>
       </div>
     </section>
   );
@@ -276,11 +160,8 @@ function ContactSection() {
 export default function HomeSections() {
   return (
     <>
-      <AboutSection />
       <ProductsSection />
-      <HumanFactorSection />
-      <RawMaterialsSection />
-      <QualitySection />
+      <CapabilitiesCarousel />
       <CallToActionSection />
       <ContactSection />
     </>

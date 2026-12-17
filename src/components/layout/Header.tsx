@@ -1,36 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
-import MobileMenu from "./MobileMenu";
+import MobileMenu from "@/src/components/layout/MobileMenu";
 import { siteConfig } from "@/src/config/site";
 
 export default function Header() {
   return (
-    <header className="fixed left-0 top-0 z-50 w-full border-b border-[#704010]/10 bg-[#fff4df]/95 shadow-sm backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 md:px-10 lg:px-12">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-brand-brown/10 bg-brand-cream/95 shadow-sm backdrop-blur-md">
+      <div className="mx-auto flex h-header max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 md:px-10 lg:px-12">
 
-        {/* Logo */}
-        <Link href="/" aria-label="Ray Color - Inicio">
+        {/* Brand logo */}
+        <Link
+          href="/"
+          aria-label={`${siteConfig.name} - Inicio`}
+          className="shrink-0"
+        >
           <Image
             src={siteConfig.logo.src}
             alt={siteConfig.logo.alt}
             width={190}
             height={68}
-            priority
-            className="h-auto w-[145px] md:w-[175px]"
+            preload
+            className="h-auto w-32 sm:w-37.5 lg:w-44"
           />
         </Link>
 
         {/* Desktop navigation */}
-        <nav className="hidden items-center gap-9 md:flex">
+        <nav
+          aria-label="Navegación principal"
+          className="hidden items-center gap-6 lg:flex xl:gap-9"
+        >
           {siteConfig.navigation.map(({ label, href }) => (
             <Link
               key={href}
               href={href}
-              className="relative text-[15px] font-semibold tracking-wide text-[#3d3028]
-              transition-colors duration-300 hover:text-[#e5262b]
-              after:absolute after:-bottom-2 after:left-0 after:h-[2px]
-              after:w-0 after:bg-[#e5262b] after:transition-all
-              after:duration-300 hover:after:w-full"
+              className="relative whitespace-nowrap text-sm font-semibold tracking-wide text-nav-text transition-colors duration-200 after:absolute after:inset-x-0 after:-bottom-2 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand-red after:transition-transform after:duration-300 hover:text-brand-red hover:after:scale-x-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-red motion-reduce:after:transition-none"
             >
               {label}
             </Link>
@@ -42,14 +45,12 @@ export default function Header() {
           href={siteConfig.contact.whatsapp.url}
           target="_blank"
           rel="noreferrer"
-          className="hidden rounded-full bg-[#e5262b] px-6 py-3 text-sm font-bold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-[#c91e24] md:inline-flex"
+          className="hidden shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-brand-red px-6 py-3 text-sm font-bold text-white shadow-md transition-colors duration-200 hover:bg-brand-red-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-red lg:inline-flex"
         >
-          Solicitar cotización
+          Cotizar ahora
         </a>
 
-        {/* Mobile navigation */}
         <MobileMenu />
-
       </div>
     </header>
   );
