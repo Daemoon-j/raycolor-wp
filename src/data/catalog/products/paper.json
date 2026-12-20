@@ -1,0 +1,38 @@
+[
+  {
+    "id": "silicone-coated-paper",
+    "slug": "silicone-coated-paper",
+    "name": "Papel Siliconado",
+    "categoryId": "paper",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "transfer-paper",
+    "slug": "transfer-paper",
+    "name": "Papel Transfer",
+    "categoryId": "paper",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "glicotte-paper",
+    "slug": "glicotte-paper",
+    "name": "Papel Glicotte",
+    "categoryId": "paper",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

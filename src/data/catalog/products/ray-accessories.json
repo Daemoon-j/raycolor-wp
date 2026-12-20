@@ -1,0 +1,14 @@
+[
+  {
+    "id": "emulsion-applicator",
+    "slug": "emulsion-applicator",
+    "name": "Aplicador de emulsión",
+    "categoryId": "ray-accessories",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

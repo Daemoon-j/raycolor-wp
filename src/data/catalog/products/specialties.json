@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rayprint-pigments",
+    "slug": "rayprint-pigments",
+    "name": "Pigmentos Rayprint",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "powders",
+    "slug": "powders",
+    "name": "Polvos",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "foil-paper",
+    "slug": "foil-paper",
+    "name": "Papel Foil",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "flock",
+    "slug": "flock",
+    "name": "Flock",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "glitter",
+    "slug": "glitter",
+    "name": "Diamantinas",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "caviar",
+    "slug": "caviar",
+    "name": "Caviar",
+    "categoryId": "specialties",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

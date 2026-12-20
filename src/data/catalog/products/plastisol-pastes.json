@@ -1,0 +1,122 @@
+[
+  {
+    "id": "transparent-base",
+    "slug": "transparent-base",
+    "name": "Base Transparente",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "thermal-base",
+    "slug": "thermal-base",
+    "name": "Base Térmica",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "phosphorescent-base",
+    "slug": "phosphorescent-base",
+    "name": "Base Fosforescente",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "suede-base",
+    "slug": "suede-base",
+    "name": "Base Gamuza",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "high-density-base",
+    "slug": "high-density-base",
+    "name": "Base Alta Densidad",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ultra-opaque-base",
+    "slug": "ultra-opaque-base",
+    "name": "Base Ultra Opaca",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ultra-colorplus-base",
+    "slug": "ultra-colorplus-base",
+    "name": "Base Ultra Colorplus",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "grey-base",
+    "slug": "grey-base",
+    "name": "Base Grey",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "smooth-plus-base",
+    "slug": "smooth-plus-base",
+    "name": "Base Smooth Plus",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "reflective-base",
+    "slug": "reflective-base",
+    "name": "Base Reflectiva",
+    "categoryId": "plastisol-pastes",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

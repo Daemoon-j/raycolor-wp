@@ -1,0 +1,93 @@
+[
+  {
+    "id": "water-based-auxiliaries",
+    "code": "AA",
+    "name": "Auxiliares agua",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "adhesives",
+    "code": "AD",
+    "name": "Adhesivos",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "plastisol-auxiliaries",
+    "code": "AP",
+    "name": "Auxiliar plastisol",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "ray-accessories",
+    "code": "AR",
+    "name": "Artículos Ray",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "water-based",
+    "code": "BA",
+    "name": "Base agua",
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "plastisol-whites",
+    "code": "BP",
+    "name": "Blancos plastisol",
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "emulsions",
+    "code": "EM",
+    "name": "Emulsiones",
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "paper",
+    "code": "PA",
+    "name": "Papel",
+    "order": 8,
+    "active": true
+  },
+  {
+    "id": "plastisol-pastes",
+    "code": "PP",
+    "name": "Pastas plastisol",
+    "order": 9,
+    "active": true
+  },
+  {
+    "id": "cleaning-chemicals",
+    "code": "QL",
+    "name": "Químicos de limpieza",
+    "order": 10,
+    "active": true
+  },
+  {
+    "id": "ecoplus-inks",
+    "code": "TE",
+    "name": "Tintas Ecoplus",
+    "order": 11,
+    "active": true
+  },
+  {
+    "id": "specialties",
+    "code": null,
+    "name": "Especialidades",
+    "order": 12,
+    "active": true
+  },
+  {
+    "id": "plastisols",
+    "code": null,
+    "name": "Plastisoles",
+    "order": 13,
+    "active": true
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "antifoil-additive",
+    "slug": "antifoil-additive",
+    "name": "Aditivo Antifoil",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "nb-plus-catalyst",
+    "slug": "nb-plus-catalyst",
+    "name": "Catalizador NB Plus",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "hd-additive",
+    "slug": "hd-additive",
+    "name": "HD Aditivo",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "stretch-additive",
+    "slug": "stretch-additive",
+    "name": "Aditivo Strech",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "cristal-clear",
+    "slug": "cristal-clear",
+    "name": "Cristal Clear",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "thinner",
+    "slug": "thinner",
+    "name": "Diluyente",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "puff-additive",
+    "slug": "puff-additive",
+    "name": "Aditivo Puff",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "thickener-2",
+    "slug": "thickener-2",
+    "name": "Espesante 2",
+    "categoryId": "plastisol-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

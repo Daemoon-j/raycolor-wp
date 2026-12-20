@@ -1,0 +1,110 @@
+[
+  {
+    "id": "aminafix-th",
+    "slug": "aminafix-th",
+    "name": "Aminafix TH",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ff-catalyst",
+    "slug": "ff-catalyst",
+    "name": "Catalizador FF",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "technical-urea",
+    "slug": "technical-urea",
+    "name": "Urea Técnica",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "softener",
+    "slug": "softener",
+    "name": "Suavizante",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "blanprint-thickener",
+    "slug": "blanprint-thickener",
+    "name": "Espesante Blanprint",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "clear-rcn-1100",
+    "slug": "clear-rcn-1100",
+    "name": "Clear RCN-1100",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "raysol-rc-44",
+    "slug": "raysol-rc-44",
+    "name": "Raysol RC-44",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "color-lux",
+    "slug": "color-lux",
+    "name": "Color Lux",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "pigment-brightener",
+    "slug": "pigment-brightener",
+    "name": "Abrillantador Pigmentos",
+    "categoryId": "water-based-auxiliaries",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

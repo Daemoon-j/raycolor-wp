@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ecowhite-white",
+    "slug": "ecowhite-white",
+    "name": "Blanco Ecowhite",
+    "categoryId": "plastisol-whites",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "poly-zero-white",
+    "slug": "poly-zero-white",
+    "name": "Blanco Poly-Zero",
+    "categoryId": "plastisol-whites",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "intense-polar-white",
+    "slug": "intense-polar-white",
+    "name": "Blanco Polar Intenso",
+    "categoryId": "plastisol-whites",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "arctic-plus-white",
+    "slug": "arctic-plus-white",
+    "name": "Blanco Ártico Plus",
+    "categoryId": "plastisol-whites",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "iceberg-white",
+    "slug": "iceberg-white",
+    "name": "Blanco Iceberg",
+    "categoryId": "plastisol-whites",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

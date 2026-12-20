@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rc-1-stain-remover",
+    "slug": "rc-1-stain-remover",
+    "name": "Desmanchador RC-1",
+    "categoryId": "cleaning-chemicals",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "xylene",
+    "slug": "xylene",
+    "name": "Xilol",
+    "categoryId": "cleaning-chemicals",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ghost-remover",
+    "slug": "ghost-remover",
+    "name": "Ghost Remover",
+    "categoryId": "cleaning-chemicals",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "supra-c",
+    "slug": "supra-c",
+    "name": "Supra C",
+    "categoryId": "cleaning-chemicals",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "screen-wash-p",
+    "slug": "screen-wash-p",
+    "name": "Screen Wash P",
+    "categoryId": "cleaning-chemicals",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

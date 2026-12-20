@@ -1,0 +1,74 @@
+[
+  {
+    "id": "colorplus-inks",
+    "slug": "colorplus-inks",
+    "name": "Tintas Colorplus",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ultra-bright-silver",
+    "slug": "ultra-bright-silver",
+    "name": "Plata Ultra Brillante",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ultra-inks",
+    "slug": "ultra-inks",
+    "name": "Tintas Ultra",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "process-inks",
+    "slug": "process-inks",
+    "name": "Tintas Process",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "rich-gold",
+    "slug": "rich-gold",
+    "name": "Oro Rico",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "concentrated-mixing-inks",
+    "slug": "concentrated-mixing-inks",
+    "name": "Tintas Mixing Concentradas",
+    "categoryId": "plastisols",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

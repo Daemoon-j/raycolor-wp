@@ -1,0 +1,62 @@
+[
+  {
+    "id": "silicone-spray",
+    "slug": "silicone-spray",
+    "name": "Silicón en spray",
+    "categoryId": "adhesives",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": true,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "hold-tight",
+    "slug": "hold-tight",
+    "name": "Adhesivo Hold Tight",
+    "categoryId": "adhesives",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": true,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "powder-adhesive",
+    "slug": "powder-adhesive",
+    "name": "Powder Adhesive",
+    "categoryId": "adhesives",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": true,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "flock-catalyst",
+    "slug": "flock-catalyst",
+    "name": "Catalizador para Flock",
+    "categoryId": "adhesives",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": true,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "rt-95",
+    "slug": "rt-95",
+    "name": "Adhesivo RT-95",
+    "categoryId": "adhesives",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": true,
+    "featured": false,
+    "active": true
+  }
+]

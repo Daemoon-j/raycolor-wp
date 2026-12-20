@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sublicolor-dyes",
+    "slug": "sublicolor-dyes",
+    "name": "Colorantes Sublicolor",
+    "categoryId": "ecoplus-inks",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ecoplus-bright-gold",
+    "slug": "ecoplus-bright-gold",
+    "name": "Oro Brillante Ecoplus",
+    "categoryId": "ecoplus-inks",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ecoplus-metallic-silver-acryl",
+    "slug": "ecoplus-metallic-silver-acryl",
+    "name": "Acril Metálico Plata Ecoplus",
+    "categoryId": "ecoplus-inks",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ecoplus-rich-gold",
+    "slug": "ecoplus-rich-gold",
+    "name": "Oro Rico Ecoplus",
+    "categoryId": "ecoplus-inks",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "ecoplus-inks",
+    "slug": "ecoplus-inks",
+    "name": "Tintas Ecoplus",
+    "categoryId": "ecoplus-inks",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]

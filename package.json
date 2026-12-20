@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "pnpm catalog:validate && next build",
     "start": "next start",
     "lint": "eslint",
-    "images:optimize": "node scripts/optimize-images.mjs"
+    "images:optimize": "node scripts/optimize-images.mjs",
+    "catalog:validate": "node scripts/validate-catalog.mjs"
   },
   "dependencies": {
     "firebase": "^13.4.0",

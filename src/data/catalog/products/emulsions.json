@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rc-5-crosslinker",
+    "slug": "rc-5-crosslinker",
+    "name": "Reticulante RC-5",
+    "categoryId": "emulsions",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "decafilm-acq",
+    "slug": "decafilm-acq",
+    "name": "Decafilm ACQ",
+    "categoryId": "emulsions",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "unifilm-txt",
+    "slug": "unifilm-txt",
+    "name": "Unifilm TXT",
+    "categoryId": "emulsions",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "diazo",
+    "slug": "diazo",
+    "name": "Diazo",
+    "categoryId": "emulsions",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "resistol-750",
+    "slug": "resistol-750",
+    "name": "Resistol 750",
+    "categoryId": "emulsions",
+    "description": "",
+    "features": [],
+    "presentations": [],
+    "hasTechnicalSheet": false,
+    "featured": false,
+    "active": true
+  }
+]
