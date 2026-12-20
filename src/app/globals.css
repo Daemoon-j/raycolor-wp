@@ -26,7 +26,27 @@
   --font-sans: Arial, Helvetica, sans-serif;
 
   /* Layout */
-  --spacing-header: 5.625rem;
+  --spacing-header: 7rem;
+
+  /* Container sizes */
+  --container-narrow: 48rem;
+  --container-standard: 90rem;
+  --container-wide: 100rem;
+
+  /* Responsive typography */
+  --text-display: clamp(2rem, 4vw, 4.5rem);
+  --text-section: clamp(1.875rem, 3vw, 3.5rem);
+  --text-subheading: clamp(1.25rem, 2vw, 2rem);
+  --text-body: clamp(1rem, 1.2vw, 1.25rem);
+  --text-eyebrow: clamp(0.75rem, 0.8vw, 0.875rem);
+
+  /* Responsive spacing */
+  --spacing-section: clamp(3rem, 5vw, 7rem);
+  --spacing-gutter: clamp(1.5rem, 4vw, 5rem);
+
+  /* Navigation typography */
+  --text-navigation: 1rem;
+  --text-navigation--line-height: 1.5rem;
 }
 
 @theme inline {
