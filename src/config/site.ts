@@ -1,3 +1,5 @@
+import type { NavigationItem } from "@/src/types/navigation";
+
 export const siteConfig = {
   name: "Ray Color",
   url: "https://raycolor.com.mx",
@@ -38,9 +40,30 @@ export const siteConfig = {
   },
 
   navigation: [
-    { label: "Nosotros", href: "/#nosotros" },
-    { label: "Productos", href: "/#productos" },
-    { label: "Infraestructura", href: "/#infraestructura" },
-    { label: "Contacto", href: "/#contacto" },
-  ],
+    {
+      label: "Inicio",
+      href: "/",
+    },
+    {
+      label: "Productos",
+      href: "/products/",
+    },
+    {
+      label: "Dónde comprar",
+      children: [
+        {
+          label: "Sucursales",
+          href: "/branches/",
+        },
+        {
+          label: "Distribuidores",
+          href: "/distributors/",
+        },
+      ],
+    },
+    {
+      label: "Contacto",
+      href: "/#contacto",
+    },
+  ] as const satisfies readonly NavigationItem[],
 } as const;
