@@ -1,0 +1,280 @@
+[
+  {
+    "id": "centro",
+    "name": "Centro",
+    "description": "",
+    "address": {
+      "street": "Calle 5 de Febrero 337",
+      "neighborhood": "Obrera",
+      "city": "Cuauhtémoc",
+      "state": "Ciudad de México",
+      "postalCode": "06800",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 5538 3461",
+        "number": "+525555383461"
+      },
+      {
+        "label": "55 3547 3738",
+        "number": "+525535473738"
+      },
+      {
+        "label": "55 4370 7259",
+        "number": "+525543707259"
+      }
+    ],
+    "whatsapp": null,
+    "email": "centro@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:30"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Centro+Ciudad+de+Mexico&destination_place_id=ChIJByERjK7_0YUR_qYmvAmKQ_E",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "naucalpan",
+    "name": "Gustavo Baz",
+    "description": "",
+    "address": {
+      "street": "Av. Dr. Gustavo Baz 347-A",
+      "neighborhood": "Ex Hacienda del Cristo",
+      "city": "Naucalpan de Juárez",
+      "state": "Estado de México",
+      "postalCode": "53138",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 5393 9781",
+        "number": "+525553939781"
+      },
+      {
+        "label": "55 4370 1531",
+        "number": "+525543701531"
+      }
+    ],
+    "whatsapp": null,
+    "email": "gustavobaz@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "08:00",
+        "closesAt": "17:00"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Gustavo+Baz+Naucalpan&destination_place_id=ChIJ6TOEmrMD0oURx25vEz8xXkg",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "neza",
+    "name": "Neza",
+    "description": "",
+    "address": {
+      "street": "Av. Adolfo López Mateos 76",
+      "neighborhood": "Metropolitana 1ra Sección",
+      "city": "Nezahualcóyotl",
+      "state": "Estado de México",
+      "postalCode": "57700",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 2228 1444",
+        "number": "+525522281444"
+      },
+      {
+        "label": "55 4370 7288",
+        "number": "+525543707288"
+      }
+    ],
+    "whatsapp": null,
+    "email": "neza@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:30"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Nezahualcoyotl&destination_place_id=ChIJY-FUrt_80YURvgwFL8Lp8_o",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "chiconcuac",
+    "name": "Chiconcuac",
+    "description": "",
+    "address": {
+      "street": "Calle Cuauhtémoc 22, Local 2",
+      "neighborhood": "San Miguel",
+      "city": "Chiconcuac",
+      "state": "Estado de México",
+      "postalCode": "56270",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "595 921 8280",
+        "number": "+525959218280"
+      },
+      {
+        "label": "595 104 3961",
+        "number": "+525951043961"
+      }
+    ],
+    "whatsapp": null,
+    "email": "chiconcuac@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:00"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Chiconcuac&destination_place_id=ChIJW-NHiZHo0YURErVOTHjrCaU",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "puebla",
+    "name": "Puebla",
+    "description": "",
+    "address": {
+      "street": "Calle 4 Sur 2301",
+      "neighborhood": "El Carmen",
+      "city": "Puebla",
+      "state": "Puebla",
+      "postalCode": "72530",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "222 211 0631",
+        "number": "+522222110631"
+      },
+      {
+        "label": "222 424 5291",
+        "number": "+522224245291"
+      }
+    ],
+    "whatsapp": null,
+    "email": "puebla@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:30"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Puebla&destination_place_id=ChIJH7dkjcHAz4URDhefPFw8T6c",
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "moroleon",
+    "name": "Moroleón",
+    "description": "",
+    "address": {
+      "street": "Av. América 595",
+      "neighborhood": "El Llanito",
+      "city": "Moroleón",
+      "state": "Guanajuato",
+      "postalCode": "38817",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "445 458 4734",
+        "number": "+524454584734"
+      },
+      {
+        "label": "445 108 3568",
+        "number": "+524451083568"
+      }
+    ],
+    "whatsapp": null,
+    "email": "moroleon@raycolor.com.mx",
+    "schedules": [],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=20.12989326,-101.18458546",
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "guadalajara",
+    "name": "Guadalajara",
+    "description": "",
+    "address": {
+      "street": "Av. 8 de Julio 555",
+      "neighborhood": "Mexicaltzingo",
+      "city": "Guadalajara",
+      "state": "Jalisco",
+      "postalCode": "44180",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "33 3613 2868",
+        "number": "+523336132868"
+      },
+      {
+        "label": "33 3496 4983",
+        "number": "+523334964983"
+      }
+    ],
+    "whatsapp": null,
+    "email": "guadalajara@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:30"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Guadalajara&destination_place_id=ChIJo63h3wGuKIQR9jmx_nU-Qfs",
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "merida",
+    "name": "Mérida",
+    "description": "",
+    "address": {
+      "street": "Calle 45, número 409",
+      "neighborhood": "Centro",
+      "city": "Mérida",
+      "state": "Yucatán",
+      "postalCode": "97000",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "999 923 8174",
+        "number": "+529999238174"
+      },
+      {
+        "label": "999 322 1194",
+        "number": "+529993221194"
+      }
+    ],
+    "whatsapp": null,
+    "email": "merida@raycolor.com.mx",
+    "schedules": [
+      {
+        "days": "Lunes a viernes",
+        "opensAt": "09:00",
+        "closesAt": "17:30"
+      }
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ray+Color+Merida&destination_place_id=ChIJ-by0YF5xVo8RfRcuUY1srpQ",
+    "order": 8,
+    "active": true
+  }
+]
