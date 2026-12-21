@@ -14,6 +14,10 @@
   --color-brand-accent: #ff9f2a;
   --color-brand-dark: #171717;
 
+  --color-whatsapp: #168344;
+  --color-whatsapp-dark: #116b37;
+  --color-whatsapp-light: #e8f7ee;
+
   /* Neutral colors */
   --color-background: #ffffff;
   --color-foreground: #202020;
@@ -47,6 +51,8 @@
   /* Navigation typography */
   --text-navigation: 1rem;
   --text-navigation--line-height: 1.5rem;
+
+
 }
 
 @theme inline {

@@ -78,15 +78,7 @@ export function getFeaturedProducts(): Product[] {
 }
 
 // Get product image path
-export function getProductImagePath(productId: string): string {
-  return `/catalog/products/${productId}/image.webp`;
-}
-
-// Get technical sheet path
-export function getTechnicalSheetPath(product: Product): string | null {
-  if (!product.hasTechnicalSheet) {
-    return null;
-  }
-
-  return `/catalog/products/${product.id}/technical-sheet.pdf`;
-}
+export {
+  getProductImagePath,
+  getTechnicalSheetPath,
+} from "./catalog-assets";
