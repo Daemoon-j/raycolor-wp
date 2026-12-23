@@ -1,0 +1,244 @@
+[
+  {
+    "id": "moroleon",
+    "name": "Moroleón",
+    "contactName": "Margarita Núñez",
+    "address": {
+      "street": "Morelos 239",
+      "neighborhood": "Centro",
+      "city": "Moroleón",
+      "state": "Guanajuato",
+      "postalCode": "38800",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "445 457 1171",
+        "number": "+524454571171"
+      },
+      {
+        "label": "445 108 6208",
+        "number": "+524451086208"
+      }
+    ],
+    "whatsapp": null,
+    "email": "serigrafia_mago@hotmail.com",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "papalotla",
+    "name": "Papalotla",
+    "contactName": "Érick Conde",
+    "address": {
+      "street": "Máximo Rojas 9",
+      "neighborhood": "El Carmen",
+      "city": "Papalotla de Xicohténcatl",
+      "state": "Tlaxcala",
+      "postalCode": "90790",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "222 483 9741",
+        "number": "+522224839741"
+      },
+      {
+        "label": "222 374 9059",
+        "number": "+522223749059"
+      }
+    ],
+    "whatsapp": null,
+    "email": "cisnerosrocio@gmail.com",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "rotufast",
+    "name": "Rotufast",
+    "contactName": "Isaac Sánchez",
+    "address": {
+      "street": "Independencia 403",
+      "neighborhood": "Bobadilla",
+      "city": "Puerto Vallarta",
+      "state": "Jalisco",
+      "postalCode": "48298",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "322 136 5057",
+        "number": "+523221365057"
+      }
+    ],
+    "whatsapp": null,
+    "email": "rotufast@prodigy.net.mx",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "moska-ink",
+    "name": "Moska Ink",
+    "contactName": null,
+    "address": {
+      "street": "Calle San Luis Potosí",
+      "neighborhood": "Nuevo México",
+      "city": "San Jacinto Amilpas",
+      "state": "Oaxaca",
+      "postalCode": "68285",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "951 136 6081",
+        "number": "+529511366081"
+      }
+    ],
+    "whatsapp": null,
+    "email": "moskaink.oax@gmail.com",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Moska+Ink+San+Jacinto+Amilpas+Oaxaca&query_place_id=ChIJ8-ZGx9Qjx4URjWoW9F9I9Hc",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "grafica-bucio",
+    "name": "Distribuidora Gráfica Bucio",
+    "contactName": "Reyes Osorio",
+    "address": {
+      "street": "Rayón 400 C",
+      "neighborhood": "Centro",
+      "city": "Morelia",
+      "state": "Michoacán",
+      "postalCode": "58000",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "443 317 7371",
+        "number": "+524433177371"
+      }
+    ],
+    "whatsapp": null,
+    "email": "digrabuc@hotmail.com",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "dymart-inks",
+    "name": "Dymart Tintas",
+    "contactName": "Aglai",
+    "address": {
+      "street": "Carretera Chiconcuac–Chiautla, local 72.E",
+      "neighborhood": "Barrio San Sebastián",
+      "city": "Chiautla",
+      "state": "Estado de México",
+      "postalCode": "",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 6583 4097",
+        "number": "+525565834097"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "naucalpan",
+    "name": "Naucalpan",
+    "contactName": "Francisco Balderas",
+    "address": {
+      "street": "",
+      "neighborhood": "Las Huertas, tercera sección",
+      "city": "Naucalpan de Juárez",
+      "state": "Estado de México",
+      "postalCode": "53427",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 6698 8350",
+        "number": "+525566988350"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "venustiano-carranza",
+    "name": "Venustiano Carranza",
+    "contactName": "Mari López",
+    "address": {
+      "street": "Moctezuma 53",
+      "neighborhood": "Arenal, primera sección",
+      "city": "Venustiano Carranza",
+      "state": "Ciudad de México",
+      "postalCode": "15600",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 5571 8463",
+        "number": "+525555718463"
+      }
+    ],
+    "whatsapp": null,
+    "email": "gsmarilopez@gmail.com",
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 8,
+    "active": true
+  },
+  {
+    "id": "jardines-de-morelos",
+    "name": "Jardines de Morelos",
+    "contactName": "José Luis Esquivel / Edmunda Sotero",
+    "address": {
+      "street": "",
+      "neighborhood": "Jardines de Morelos",
+      "city": "Ecatepec de Morelos",
+      "state": "Estado de México",
+      "postalCode": "55070",
+      "country": "México"
+    },
+    "phones": [
+      {
+        "label": "55 5839 6776",
+        "number": "+525558396776"
+      }
+    ],
+    "whatsapp": null,
+    "email": null,
+    "website": null,
+    "schedules": [],
+    "googleMapsUrl": null,
+    "order": 9,
+    "active": true
+  }
+]
